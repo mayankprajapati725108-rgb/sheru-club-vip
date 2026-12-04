@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#0b0b0b">
+  <title>Deposit · SHERU CLUB VIP</title>
+  <link rel="manifest" href="manifest.json">
+  <link rel="icon" href="assets/icon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="assets/css/styles.css">
+  <script src="assets/js/app.js" defer></script>
+</head>
+<body data-page="deposit">
+  <header class="site-header">
+    <a class="brand" href="index.html"><img src="assets/icon.svg" alt="" width="38" height="38"><span>SHERU <strong>CLUB VIP</strong></span></a>
+    <nav class="site-nav"><a href="dashboard.html">Dashboard</a><a href="history.html">History</a></nav>
+  </header>
+  <main class="page-wrap">
+    <div class="page-heading">
+      <div><p class="eyebrow">MANUAL PAYMENT REVIEW</p><h1>Deposit instructions</h1></div>
+      <span class="status-pill">Manual verification</span>
+    </div>
+    <section class="deposit-grid">
+      <article class="panel">
+        <h2>Payment details</h2>
+        <p class="muted">Pay only after confirming the payment destination with the service administrator.</p>
+        <div class="payment-detail"><span>UPI ID</span><strong>7251080217@fam</strong></div>
+        <div class="payment-detail"><span>Minimum</span><strong>₹100</strong></div>
+        <div class="payment-detail"><span>Maximum</span><strong>₹50,000</strong></div>
+        <div class="qr-box">
+          <img id="deposit-qr" alt="Administrator-provided payment QR code" hidden>
+          <p id="qr-message" class="muted">Loading administrator-provided QR code…</p>
+        </div>
+        <p class="field-help">The QR image is loaded from the backend. Verify the destination before paying. Never rely on a QR image from an untrusted source.</p>
+      </article>
+      <article class="panel">
+        <h2>Submit a transaction reference</h2>
+        <p class="muted">Submission requests manual review. It does not confirm payment or add funds.</p>
+        <form id="deposit-form" class="form-stack">
+          <label for="deposit-amount">Amount (INR)</label>
+          <input id="deposit-amount" name="amount" type="number" min="100" max="50000" step="1" inputmode="numeric" required>
+          <label for="deposit-reference">Transaction reference number</label>
+          <input id="deposit-reference" name="reference" type="text" minlength="6" maxlength="120" autocomplete="off" required>
+          <button class="button" type="submit">Submit for manual review</button>
+          <p class="form-message" aria-live="polite"></p>
+        </form>
+        <div class="notice notice-small">
+          Status remains pending until a trusted administrator verifies the transaction through the backend.
+        </div>
+      </article>
+    </section>
+  </main>
+  <footer class="site-footer"><span>© <span data-year></span> SHERU CLUB VIP</span></footer>
+</body>
+</html>

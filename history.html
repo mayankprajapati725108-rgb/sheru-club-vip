@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#0b0b0b">
+  <title>Transaction history · SHERU CLUB VIP</title>
+  <link rel="manifest" href="manifest.json">
+  <link rel="icon" href="assets/icon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="assets/css/styles.css">
+  <script src="assets/js/app.js" defer></script>
+</head>
+<body data-page="history">
+  <header class="site-header">
+    <a class="brand" href="index.html"><img src="assets/icon.svg" alt="" width="38" height="38"><span>SHERU <strong>CLUB VIP</strong></span></a>
+    <nav class="site-nav"><a href="dashboard.html">Dashboard</a><a href="deposit.html">Deposit</a></nav>
+  </header>
+  <main class="page-wrap">
+    <div class="page-heading">
+      <div><p class="eyebrow">ACCOUNT ACTIVITY</p><h1>Transaction history</h1></div>
+    </div>
+    <section class="panel">
+      <p class="form-message" id="history-message" aria-live="polite">Loading transactions…</p>
+      <div class="table-wrap">
+        <table>
+          <thead><tr><th>Date</th><th>Reference</th><th>Amount</th><th>Status</th></tr></thead>
+          <tbody id="history-rows"></tbody>
+        </table>
+      </div>
+      <p class="field-help">Statuses are supplied by the backend. A pending transaction is not an approved payment.</p>
+    </section>
+  </main>
+  <footer class="site-footer"><span>© <span data-year></span> SHERU CLUB VIP</span></footer>
+</body>
+</html>

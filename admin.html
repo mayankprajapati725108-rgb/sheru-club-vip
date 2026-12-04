@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#0b0b0b">
+  <title>Admin · SHERU CLUB VIP</title>
+  <link rel="manifest" href="manifest.json">
+  <link rel="icon" href="assets/icon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="assets/css/styles.css">
+  <script src="assets/js/app.js" defer></script>
+</head>
+<body data-page="admin">
+  <header class="site-header">
+    <a class="brand" href="index.html"><img src="assets/icon.svg" alt="" width="38" height="38"><span>SHERU <strong>CLUB VIP</strong></span></a>
+    <nav class="site-nav"><a href="dashboard.html">Dashboard</a><button class="button button-small button-outline" type="button" data-logout>Log out</button></nav>
+  </header>
+  <main class="page-wrap">
+    <div class="page-heading">
+      <div><p class="eyebrow">RESTRICTED AREA</p><h1>Admin interface</h1></div>
+      <span class="status-pill">Backend authorization required</span>
+    </div>
+    <section class="panel">
+      <p class="notice">This page is not an access-control boundary. The backend must authenticate the administrator, authorize every request, and record an audit trail. Never put admin passwords or authorization secrets in frontend files.</p>
+      <p id="admin-message" class="form-message" aria-live="polite">Loading admin data…</p>
+      <div class="table-wrap">
+        <table>
+          <thead><tr><th>Date</th><th>Member</th><th>Reference</th><th>Amount</th><th>Status</th><th>Action</th></tr></thead>
+          <tbody id="admin-rows"></tbody>
+        </table>
+      </div>
+      <p class="field-help">Approval or rejection requests are sent to the backend for authorization and manual verification.</p>
+    </section>
+  </main>
+  <footer class="site-footer"><span>© <span data-year></span> SHERU CLUB VIP</span></footer>
+</body>
+</html>

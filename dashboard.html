@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#0b0b0b">
+  <title>Dashboard · SHERU CLUB VIP</title>
+  <link rel="manifest" href="manifest.json">
+  <link rel="icon" href="assets/icon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="assets/css/styles.css">
+  <script src="assets/js/app.js" defer></script>
+</head>
+<body data-page="dashboard">
+  <header class="site-header">
+    <a class="brand" href="index.html"><img src="assets/icon.svg" alt="" width="38" height="38"><span>SHERU <strong>CLUB VIP</strong></span></a>
+    <nav class="site-nav">
+      <a href="deposit.html">Deposit</a>
+      <a href="history.html">History</a>
+      <button class="button button-small button-outline" type="button" data-logout>Log out</button>
+    </nav>
+  </header>
+  <main class="page-wrap">
+    <div class="page-heading">
+      <div><p class="eyebrow">MEMBER AREA</p><h1>Your dashboard</h1></div>
+      <span class="status-pill" id="account-status">Loading account</span>
+    </div>
+    <section class="dashboard-grid">
+      <article class="panel balance-card">
+        <p class="eyebrow">WALLET BALANCE</p>
+        <p class="balance" id="wallet-balance">—</p>
+        <p class="muted">Balance is displayed only when provided by the authenticated backend.</p>
+        <a class="button" href="deposit.html">Deposit instructions</a>
+      </article>
+      <article class="panel">
+        <p class="eyebrow">ACCOUNT</p>
+        <h2 id="member-name">Loading…</h2>
+        <p class="muted" id="member-email">Account information is retrieved securely.</p>
+        <a class="text-link" href="history.html">View transaction history →</a>
+      </article>
+    </section>
+    <p class="form-message page-message" id="dashboard-message" aria-live="polite">Connecting to account service…</p>
+  </main>
+  <footer class="site-footer"><span>© <span data-year></span> SHERU CLUB VIP</span></footer>
+</body>
+</html>
